@@ -1,0 +1,29 @@
+Experiment summary
+
+   model_type   p  hidden  params   val_MAE   val_MSE  train_epochs             model_path
+13        RNN  10    16.0     321  0.024767  0.006585            80  models/RNN_p10_h16.pt
+14        RNN  10    32.0    1153  0.029288  0.006665            80  models/RNN_p10_h32.pt
+11        RNN   5    16.0     321  0.032219  0.006723            80   models/RNN_p5_h16.pt
+10        RNN   3    32.0    1153  0.030661  0.006727            80   models/RNN_p3_h32.pt
+12        RNN   5    32.0    1153  0.027040  0.006729            80   models/RNN_p5_h32.pt
+9         RNN   3    16.0     321  0.028506  0.006825            80   models/RNN_p3_h16.pt
+6         MLP   5    32.0     225  0.027089  0.006927            80   models/MLP_p5_h32.pt
+7         MLP  10    16.0     193  0.027390  0.007010            80  models/MLP_p10_h16.pt
+8         MLP  10    32.0     385  0.027841  0.007084            80  models/MLP_p10_h32.pt
+3         MLP   3    16.0      81  0.032602  0.007591            80   models/MLP_p3_h16.ptBEST RNN configuration (from sweep):
+
+model_type                        RNN
+p                                  10
+hidden                           16.0
+params                            321
+val_MAE                      0.024767
+val_MSE                      0.006585
+train_epochs                       80
+model_path      models/RNN_p10_h16.pt
+
+Single-step test results:
+
+RNN single-step MAE=0.024285, MSE=0.006214
+Analytic single-step MAE=0.024285, MSE=0.006214
+
+Plots saved to plots/*.png

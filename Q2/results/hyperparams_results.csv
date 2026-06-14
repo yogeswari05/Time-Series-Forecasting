@@ -1,0 +1,16 @@
+model_type,p,hidden,params,val_MAE,val_MSE,train_epochs,model_path
+LinearAR,3,,4,0.630707,0.409097,80,models/LinearAR_p3.pt
+LinearAR,5,,6,0.956617,0.923725,80,models/LinearAR_p5.pt
+LinearAR,10,,11,0.467201,0.226240,80,models/LinearAR_p10.pt
+MLP,3,16,81,0.032602,0.007591,80,models/MLP_p3_h16.pt
+MLP,3,32,161,0.034145,0.008013,80,models/MLP_p3_h32.pt
+MLP,5,16,113,0.095252,0.014094,80,models/MLP_p5_h16.pt
+MLP,5,32,225,0.027089,0.006927,80,models/MLP_p5_h32.pt
+MLP,10,16,193,0.027390,0.007010,80,models/MLP_p10_h16.pt
+MLP,10,32,385,0.027841,0.007084,80,models/MLP_p10_h32.pt
+RNN,3,16,321,0.028506,0.006825,80,models/RNN_p3_h16.pt
+RNN,3,32,1153,0.030661,0.006727,80,models/RNN_p3_h32.pt
+RNN,5,16,321,0.032219,0.006723,80,models/RNN_p5_h16.pt
+RNN,5,32,1153,0.027040,0.006729,80,models/RNN_p5_h32.pt
+RNN,10,16,321,0.024767,0.006585,80,models/RNN_p10_h16.pt
+RNN,10,32,1153,0.029288,0.006665,80,models/RNN_p10_h32.pt
